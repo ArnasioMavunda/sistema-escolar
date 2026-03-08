@@ -1,0 +1,16 @@
+2026-03-08 16:05:15 | RFID não encontrado: 00909559
+2026-03-08 16:07:16 | RFID não encontrado: 00909559
+2026-03-08 16:09:50 | RFID não encontrado: 00909559
+2026-03-08 16:10:00 | RFID não encontrado: 00909559
+2026-03-08 16:10:30 | RFID não encontrado: 00909559
+2026-03-08 16:11:11 | RFID não encontrado: 006F6AA6
+2026-03-08 16:30:59 | RFID não encontrado: 9475417
+2026-03-08 16:31:18 | RFID não encontrado: 9421513
+2026-03-08 16:31:48 | RFID não encontrado: 7355702
+2026-03-08 16:32:02 | RFID não encontrado: 7355702
+2026-03-08 17:20:40 | Presença: Alexandre Fernando Monteiro Pereira | Tempo 6 | Status: presente | Hora: 17:20:39
+2026-03-08 17:27:12 | Presença: AGNALDA KUNJIKISSE JELEMBI VAPOR | Tempo 6 | Status: presente | Hora: 17:27:12
+2026-03-08 17:32:26 | Presença: DOMINGOS CASELO KALWIJI SAMANJATA | Tempo 6 | Status: presente | Hora: 17:32:26
+2026-03-08 17:38:36 | Presença: Maria Da Conceição José Pena | Tempo 6 | Status: presente | Hora: 17:38:35
+2026-03-08 17:59:12 | Presença: Maria Da Conceição José Pena | Tempo 6 | Status: presente | Hora: 17:59:12
+2026-03-08 17:59:15 | Presença: Maria Da Conceição José Pena | Tempo 6 | Status: presente | Hora: 17:59:15
